@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em Busca da Cidade Perdida - Fantasia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <!-- TELA INICIAL -->
+        <div class="passo ativo" id="passo-0">
+            <p>Um dia desses, dentro de um livro antigo da biblioteca, eu descobri uma carta sobre um reino mágico esquecido, escondido por névoas e guardiões ancestrais. Nessa carta, a autora deixa algumas pistas para encontrar esse lugar e eu decidi segui-las!</p>
+            <button class="btn-proximo" data-proximo="1">Floresta Sombria</button>
+            <button class="btn-proximo" data-proximo="2">Montanhas de Cristal</button>
+        </div>
+
+        <!-- FASE 1 -->
+        <div class="passo" id="passo-1">
+            <p>Você começa sua jornada na Floresta Sombria ao amanhecer. As árvores antigas sussurram segredos e você encontra uma bifurcação marcada por símbolos brilhantes.</p>
+            <button class="btn-proximo" data-proximo="3">Seguir a trilha iluminada por vagalumes</button>
+            <button class="btn-proximo" data-proximo="4">Entrar nas ruínas cobertas de musgo</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>Nas Montanhas de Cristal, o vento sopra forte e reflete luzes coloridas nas rochas. Logo à frente, você avista duas passagens distintas.</p>
+            <button class="btn-proximo" data-proximo="5">Escalar até o pico nevado</button>
+            <button class="btn-proximo" data-proximo="6">Explorar a caverna subterrânea</button>
+        </div>
+
+        <!-- FASE 2 -->
+        <div class="passo" id="passo-3">
+            <p>Os vagalumes levam você até um lago de águas prateadas. No centro dele flutua uma ilha com um altar de pedra, enquanto na margem há um velho barco de madeira.</p>
+            <button class="btn-proximo" data-proximo="7">Atravessar o lago com o barco</button>
+            <button class="btn-proximo" data-proximo="8">Beber a água prateada do lago</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <p>Dentro das ruínas, você encontra um golem de pedra adormecido segurando um mapa dourado, e uma escadaria que desce para a escuridão.</p>
+            <button class="btn-proximo" data-proximo="9">Tentar pegar o mapa sem acordá-lo</button>
+            <button class="btn-proximo" data-proximo="10">Descer a escadaria secreta</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>No topo do pico nevado, um dragão de gelo observa o horizonte. Ao lado dele há um ninho com ovos brilhantes e um portal feito de nuvens.</p>
+            <button class="btn-proximo" data-proximo="11">Aproximar-se do dragão com respeito</button>
+            <button class="btn-proximo" data-proximo="12">Correr diretamente para o portal</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>A caverna subterrânea é iluminada por cristais gigantes. Você encontra uma forja mágica ainda acesa e um rio subterrâneo que corre para dentro da montanha.</p>
+            <button class="btn-proximo" data-proximo="13">Forjar uma chave com os cristais</button>
+            <button class="btn-proximo" data-proximo="14">Seguir a correnteza do rio subterrâneo</button>
+        </div>
+
+        <!-- FASE 3: OS 8 FINAIS -->
+        <div class="passo" id="passo-7">
+            <p><strong>Final 1 - O Guardião da Ilha:</strong> Ao chegar ao altar no centro do lago, a espada ancestral reconhece seu coração puro. Você se torna o novo protetor do reino mágico.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p><strong>Final 2 - O Sono Encantado:</strong> A água prateada era uma poção de estase temporal. Você adormece pacificamente às margens do lago, tornando-se parte da lenda da floresta.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p><strong>Final 3 - O Tesouro Revelado:</strong> Com passos silenciosos, você recupera o mapa dourado. Ele revela a localização exata da Cidade Perdida e todas as suas riquezas.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+
+        <div class="passo" id="passo-10">
+            <p><strong>Final 4 - Perdido no Labirinto:</strong> A escadaria leva a um labirinto infinito de espelhos mágicos. Você passa o resto dos dias tentando decifrar qual reflexo mostra a saída.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+
+        <div class="passo" id="passo-11">
+            <p><strong>Final 5 - Cavaleiro dos Céus:</strong> O dragão de gelo aceita sua coragem e permite que você monte em suas costas, levando você voando até a cidadela flutuante.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+
+        <div class="passo" id="passo-12">
+            <p><strong>Final 6 - Viajante de Outro Mundo:</strong> O portal era instável e transportou você para uma dimensão paralela onde a magia ainda está nascendo.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+
+        <div class="passo" id="passo-13">
+            <p><strong>Final 7 - Mestre Artífice:</strong> A chave de cristal abre a porta oculta na rocha, revelando a grande biblioteca arcana com todo o conhecimento do mundo antigo.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+
+        <div class="passo" id="passo-14">
+            <p><strong>Final 8 - O Mar Subterrâneo:</strong> O rio deságua em um oceano oculto sob a terra, onde sereias e criaturas luminosas recebem você como o primeiro visitante humano em séculos.</p>
+            <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
